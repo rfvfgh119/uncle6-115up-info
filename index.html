@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>六號叔叔｜115 上學期【期末我陪你跑】全套介紹・怎麼用＆怎麼買</title>
+  <style>
+    :root {
+      --bg: #FDFBF7;
+      --dot: #E6DFD3;
+      --card: #FFFFFF;
+      --text: #2C2A35;
+      --muted: #5F5B6B;
+      --border: #E5DFF0;
+      --primary: #6D4C9E;
+      --primary-soft: #F3EEFA;
+      --gold: #F5C451;
+      --gold-soft: #FFF8E1;
+      --green: #15803D;
+      --green-soft: #DCFCE7;
+      --warm: #D97706;
+      --warm-soft: #FEF3C7;
+      --shadow: 0 8px 24px rgba(44, 42, 53, 0.07);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--dot) 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 16px 64px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(135deg, #FFFFFF 0%, #F7F2FC 100%);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+      text-align: center;
+    }
+    .tape {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.5deg);
+      width: 112px;
+      height: 22px;
+      background: repeating-linear-gradient(-45deg, #F7DF9C, #F7DF9C 8px, #FCEEC5 8px, #FCEEC5 16px);
+      border-radius: 3px;
+    }
+    .pill {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 1.85rem;
+      line-height: 1.35;
+    }
+    .hero .subtitle {
+      max-width: 680px;
+      margin: 0 auto 20px;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .price-banner {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px 18px;
+      background: var(--gold-soft);
+      border: 2px solid var(--gold);
+      border-radius: 16px;
+      padding: 12px 20px;
+      margin-bottom: 22px;
+      font-weight: 800;
+      color: #6B4400;
+    }
+    .price-num {
+      font-size: 1.45rem;
+      color: #B45309;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.02rem;
+      padding: 14px 24px;
+      border-radius: 14px;
+      min-width: 220px;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-try {
+      background: #FFFFFF;
+      color: var(--primary);
+      border: 2.5px solid var(--primary);
+    }
+    .btn-try:hover { background: var(--primary-soft); }
+    .btn-buy {
+      background: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(109, 76, 158, 0.25);
+    }
+    .btn-buy:hover { opacity: 0.93; }
+
+    /* Before / After strip */
+    .compare {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .cmp-box {
+      border-radius: 16px;
+      padding: 18px 20px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+    .cmp-box.before { border-left: 6px solid #DC2626; background: #FFF9F9; }
+    .cmp-box.after { border-left: 6px solid #15803D; background: #F5FDF8; }
+    .cmp-box h3 { margin: 0 0 8px; font-size: 1.06rem; }
+    .cmp-box p { margin: 0; font-size: 0.94rem; color: var(--muted); }
+
+    /* Section headings */
+    .sec-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 32px 0 14px;
+      font-size: 1.28rem;
+      font-weight: 900;
+    }
+    .sec-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    /* Feature cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .card-tag.hot { background: var(--warm-soft); color: #92400E; }
+    .card-tag.new { background: var(--green-soft); color: var(--green); }
+    .card h3 { margin: 0 0 6px; font-size: 1.08rem; }
+    .card p { margin: 0; font-size: 0.92rem; color: var(--muted); }
+
+    /* Steps */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .step {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-top: 5px solid var(--primary);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .step-num {
+      font-size: 0.85rem;
+      font-weight: 900;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .step h4 { margin: 0 0 6px; font-size: 1.02rem; }
+    .step p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+
+    /* Honest philosophy box */
+    .honest {
+      background: var(--card);
+      border: 2px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-top: 26px;
+      box-shadow: var(--shadow);
+    }
+    .honest h3 { margin: 0 0 8px; font-size: 1.1rem; color: #784F00; }
+    .honest p { margin: 0 0 8px; font-size: 0.95rem; color: var(--text); }
+    .honest p:last-child { margin-bottom: 0; }
+
+    /* Bottom CTA */
+    .bottom-cta {
+      margin-top: 28px;
+      background: linear-gradient(135deg, #6D4C9E 0%, #4E3478 100%);
+      color: #FFFFFF;
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .bottom-cta h2 { margin: 0 0 8px; font-size: 1.45rem; }
+    .bottom-cta p { margin: 0 0 20px; opacity: 0.92; font-size: 0.98rem; }
+    .bottom-cta .btn-try { background: #FFFFFF; color: #4E3478; border: none; }
+    .bottom-cta .btn-buy { background: var(--gold); color: #3F2700; box-shadow: none; }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    @media print {
+      body { background: #fff !important; font-size: 13px !important; }
+      .card, .hero, .step, .cmp-box, .honest { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="tape"></div>
+      <div class="pill">國小五、六年級上學期｜康軒・南一・翰林全版本</div>
+      <h1>六號叔叔【期末我陪你跑】全套介紹</h1>
+      <p class="subtitle">
+        社會影片看完了，題目還是不會寫？<br>
+        先別急著整本重讀——幫孩子找出「真正卡住的地方」，把時間只花在會失分的盲點上！
+      </p>
+
+      <div class="price-banner">
+        <span>方案費用：<span class="price-num">NT$300</span>（單一年級＋單一版本）</span>
+        <span>📌 數位教材，不寄送紙本（含 A4 列印版）</span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-try" href="https://reurl.cc/NO5Wgp" target="_blank" rel="noopener noreferrer">👀 先免費試閱一課（滿意再訂）</a>
+        <a class="btn btn-buy" href="https://forms.gle/9poQid2RdCsKdRWQ8" target="_blank" rel="noopener noreferrer">🛒 填單訂購期末陪跑方案</a>
+      </div>
+    </section>
+
+    <section class="compare">
+      <div class="cmp-box before">
+        <h3>❌ 以前考前複習的痛苦</h3>
+        <p>厚厚課本死背硬記、考卷寫完對完答案就收進書包，錯過的觀念段考照樣錯；爸媽沒時間翻課本，只能乾著急。</p>
+      </div>
+      <div class="cmp-box after">
+        <h3>✅ 加入陪跑後的省力節奏</h3>
+        <p>用 5 題快篩 3 分鐘抓盲點 ➔ 漫畫與圖卡秒懂觀念 ➔ 紙本列印＋10 碼回填自動記錯題 ➔ 考前只補真正不熟的那幾格！</p>
+      </div>
+    </section>
+
+    <div class="sec-head">
+      <span class="sec-icon">📦</span>
+      <span>加入馬上解鎖！全套專屬裝備一覽</span>
+    </div>
+    <section class="grid">
+      <article class="card">
+        <span class="card-tag">1. 專屬陪跑網頁</span>
+        <h3>📖 五步破關＋互動複習手帳</h3>
+        <p>提前看故事影片、30 題基礎測驗、重點彙整影片、100 題抽 50 題重點測驗；加上每課近 20 頁、含全課心智圖的「互動挖空手帳」（支援大字閱讀，列印自動保留空格）。</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">2. 觀念漫畫</span>
+        <h3>📘 12 本必考陷阱・冒險漫畫</h3>
+        <p>五上、六上各獨立 12 本（每本 12 頁）。交叉比對三版考卷依出題頻率排序，標註適用版本，睡前輕鬆翻閱破解魔王誘答題。</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag">3. 時間軸與方位</span>
+        <h3>🗺️ 年代前後順序 × 地形方位</h3>
+        <p>專攻最容易「有讀卻寫錯」的兩大魔王區！含 2 本跨版特輯漫畫、A4 彩色速記圖卡全套＋總表、以及考前 15 題防呆檢核卷（紙本＋線上診斷，可只重練錯題）。</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag hot">4. 爸媽神隊友</span>
+        <h3>🚦 家長精熟度快篩（紅黃綠燈）</h3>
+        <p>專為「沒時間看課本」的家長設計！附 10 秒看懂圖解懶人包，照唸 5 題聽關鍵字點紅黃綠燈，自動出小抄排雷；考前 3 天只問紅黃燈只要 3 分鐘！</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag hot">5. 智慧弱點診斷</span>
+        <h3>🏰 六號叔叔｜社會科攻略基地</h3>
+        <p>無廣告智慧練習網（全站 6,513 題、8 種段考題型、對照課本頁碼與選項迷思解析）。支援「紙本列印＋10 碼回填」護眼同步數位錯題本、「隔日答穩」機制與家長白話報告！</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag hot">6. 實體實戰考卷</span>
+        <h3>📝 5 份分級實體測驗考卷</h3>
+        <p>皆附「詳解與知識落點」PDF：卷一基礎、卷二進階跨單元魔王、卷三三年內新聞時事（2024–2025）、卷四一年內最新時事（202512–2026）、卷五考前必讀挖空卷！</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag new">7. 戰友搶先看＆搶先練</span>
+        <h3>🎬 期末總複習影片 ＆ 300 題測驗</h3>
+        <p>已上傳【不公開】版本專屬期末考總複習影片，並配對好專屬版本的 Wayground 基礎 100 題＋進階素養 200 題，付費戰友現在就能搶先使用！</p>
+      </article>
+
+      <article class="card">
+        <span class="card-tag new">8. 考前一週壓軸</span>
+        <h3>📰 考前一週・最新新聞素養題</h3>
+        <p>配合考前最新時事推出的壓軸素養考題，完成後自動放進你的專屬雲端硬碟，一路陪孩子穩穩走到考前最後一天！</p>
+      </article>
+    </section>
+
+    <div class="sec-head">
+      <span class="sec-icon">🗺️</span>
+      <span>加入後怎麼用？（考前不崩潰 3 階段）</span>
+    </div>
+    <section class="steps">
+      <div class="step">
+        <div class="step-num">STEP 1｜平日 10～15 分鐘</div>
+        <h4>補弱課次＋鎖記憶</h4>
+        <p>進陪跑網頁跑不熟的課次，看完影片用家長快篩唸 5 題；睡前翻 1 本漫畫，攻略基地每天練 10 題。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 2｜考前 1～2 週</div>
+        <h4>總複習＋分級實戰</h4>
+        <p>看總複習影片拉出全貌 ➔ 跑年代×方位 15 題 ➔ 玩 Wayground 300 題 ➔ 印出 5 份分級考卷練手感。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">STEP 3｜考前最後 3 天</div>
+        <h4>只補紅黃燈＋清錯題</h4>
+        <p>攻略基地把錯題本清零，爸媽用快篩只複習紅黃燈（3 分鐘），再補最新新聞素養題，輕鬆上考場！</p>
+      </div>
+    </section>
+
+    <div class="sec-head">
+      <span class="sec-icon">🛒</span>
+      <span>怎麼購買與領取？（4 步驟超簡單）</span>
+    </div>
+    <section class="steps">
+      <div class="step">
+        <div class="step-num">步驟 1</div>
+        <h4>先免費試閱一課</h4>
+        <p>點擊「免費試閱一課」先帶孩子體驗看看，確定風格與難易度適合孩子再訂購！</p>
+      </div>
+      <div class="step">
+        <div class="step-num">步驟 2</div>
+        <h4>填寫訂購表單</h4>
+        <p>點擊「訂購表單」，選擇孩子的年級與版本（康軒／南一／翰林），並留下常用 Gmail。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">步驟 3</div>
+        <h4>完成 NT$300 匯款</h4>
+        <p>依表單指示完成匯款並回報核對（單一年級＋單一版本 NT$300）。</p>
+      </div>
+      <div class="step">
+        <div class="step-num">步驟 4</div>
+        <h4>一頁總控台一次開通</h4>
+        <p>確認收款後，叔叔會開通你的雲端硬碟與攻略基地白名單，並傳給你「版本專屬總控台」一鍵全開！</p>
+      </div>
+    </section>
+
+    <section class="honest">
+      <h3>❤️ 六號叔叔的真心話與免費界線</h3>
+      <p>這個頻道一開始本來就不是以營利為主，所以原本的故事影片、期末總複習影片，以及考前最後一週的線上測驗，最後一樣都會公開免費分享給所有學生幫助學習。</p>
+      <p>開立【期末我陪你跑】方案，是因為現在 AI 工具與系統開發成本越來越高，希望能把這些「幫爸媽省時間、幫孩子精準抓漏」的進階工具整合成完整套組，提供給有需求的家庭搶先使用，同時也支持這個無廣告頻道繼續走下去！</p>
+    </section>
+
+    <section class="bottom-cta">
+      <h2>先免費試閱，覺得適合再加入！</h2>
+      <p>五、六年級上學期｜康軒・南一・翰林｜NT$300（數位教材，不寄送紙本）</p>
+      <div class="cta-row">
+        <a class="btn btn-try" href="https://reurl.cc/NO5Wgp" target="_blank" rel="noopener noreferrer">👀 免費試閱一課</a>
+        <a class="btn btn-buy" href="https://forms.gle/9poQid2RdCsKdRWQ8" target="_blank" rel="noopener noreferrer">🛒 前往訂購表單</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>※ 教材影片或截圖中之測驗成績僅為示意資料。本教材由六號叔叔自行整理，與各教科書出版社沒有合作關係。</p>
+    </footer>
+  </main>
+</body>
+</html>
